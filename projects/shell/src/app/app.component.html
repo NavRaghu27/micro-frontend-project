@@ -1,0 +1,11 @@
+<nav style="background: #333; padding: 10px; margin-bottom: 20px;">
+  <a routerLink="/" style="color: white; margin-right: 15px;">Home</a>
+  <a routerLink="/mfe1" style="color: white; margin-right: 15px;">Load MFE1</a>
+  <a routerLink="/mfe2" style="color: white;">Load MFE2</a>
+</nav>
+
+<div style="border: 2px dashed #333; padding: 20px;">
+  <p>Shell Application Area</p>
+  <!-- The Micro-Frontend will load here: -->
+  <router-outlet></router-outlet>
+</div>
