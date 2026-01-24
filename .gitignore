@@ -41,4 +41,4 @@ testem.log
 .DS_Store
 Thumbs.db
 
-code_review_log.csv
+/code_reviews.csv
